@@ -5,7 +5,7 @@
 - ⚔️ Demolay - D.469
 - 📫 E-mail para contato: lorenzobenetti@alunos.utfpr.edu.br
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=donut)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=donut)](https://github.com/Benetti003/github-readme-stats)
 
 <header>
   <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
