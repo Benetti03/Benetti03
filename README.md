@@ -1,15 +1,15 @@
 ## Olá, eu sou Lorenzo Benetti 👋
 
-- 🔭 Estagiário na empresa RPi Souluções - Pato Branco - PR (Dev FullStack - Java & Delphi)
-- 👩‍💻 Estudante de Engenharia da Computação
+- 🔭 Trainee na empresa RPi Souluções (RP Info Sistemas) - Pato Branco - PR (Dev FullStack - Java & Delphi)
+- 👨‍💻 Estudante de Engenharia da Computação
 - ⚔️ Demolay - D.469
 - 📫 E-mail para contato: lorenzobenetti@alunos.utfpr.edu.br
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=donut)](https://github.com/Benetti003/github-readme-stats)
 
-<header>
-  <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-</header>
+
+<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
 
 -Linguagens com conhecimento: 
 
